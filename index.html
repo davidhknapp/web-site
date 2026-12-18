@@ -47,11 +47,11 @@ nav a:hover{background:#ffffff1f}nav a.cta{background:var(--gold);color:#2a0d16;
 .hero h1{font-size:clamp(36px,5.4vw,60px);line-height:1.04}
 .hero p{font-size:19px;color:#f3dfe4}
 .hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
-.hero svg{width:100%;height:auto;display:block}
+.hero .hp{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%;display:block;border-radius:22px;box-shadow:0 0 0 6px #d8b24c33}
 .logos{margin-top:clamp(32px,5vw,56px);background:var(--gd);padding:18px 0}
 .logos .w{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:center;grid-template-columns:none}
 .logos b{font-size:15px;color:#e9d6db;font-weight:700;opacity:.9}.logos small{font-size:13px;color:var(--gold);width:100%;text-align:center}
-@media(max-width:760px){.hero .w{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:520px;margin:0 auto}}
+@media(max-width:760px){.hero .w{grid-template-columns:minmax(0,1fr)}.hero .hp{aspect-ratio:3/2}}
 </style>
 <div class="hero" id="top">
 <div class="w">
@@ -60,36 +60,22 @@ nav a:hover{background:#ffffff1f}nav a.cta{background:var(--gold);color:#2a0d16;
 <p>I research and teach classroom DJing, modern band, music technology and community music, and turn that research into tools teachers can use on Monday.</p>
 <div class="acts"><a class="btn" href="#resources">Browse resources</a><a class="btn o" href="#about">About David</a></div>
 </div>
-<svg viewBox="0 0 560 420" role="img" aria-label="Illustration of a DJ controller with two jog wheels, colored performance pads and a crossfader">
-<defs><radialGradient id="pl" cx=".4" cy=".35"><stop offset="0" stop-color="#3a2a30"/><stop offset="1" stop-color="#120a0d"/></radialGradient></defs>
-<rect x="18" y="70" width="524" height="300" rx="26" fill="#1a0f13"/>
-<rect x="18" y="70" width="524" height="300" rx="26" fill="none" stroke="#d8b24c" stroke-opacity=".35" stroke-width="2"/>
-<g id="jog"><circle cx="130" cy="190" r="92" fill="url(#pl)"/><g fill="none" stroke="#ffffff" stroke-opacity=".08"><circle cx="130" cy="190" r="80"/><circle cx="130" cy="190" r="68"/><circle cx="130" cy="190" r="56"/><circle cx="130" cy="190" r="44"/></g><circle cx="130" cy="190" r="26" fill="#d8b24c"/><circle cx="130" cy="190" r="4" fill="#1a0f13"/><rect x="127" y="104" width="6" height="22" rx="3" fill="#14a3a0"/></g>
-<use href="#jog" x="300"/>
-<g><rect x="250" y="100" width="60" height="140" rx="10" fill="#26171d"/>
-<rect x="264" y="116" width="6" height="108" rx="3" fill="#3d2a31"/><rect x="290" y="116" width="6" height="108" rx="3" fill="#3d2a31"/>
-<rect x="257" y="150" width="20" height="12" rx="3" fill="#f4ecee"/><rect x="283" y="180" width="20" height="12" rx="3" fill="#f4ecee"/>
-<rect x="240" y="258" width="80" height="10" rx="5" fill="#3d2a31"/><rect x="268" y="252" width="24" height="22" rx="4" fill="#f4ecee"/></g>
-<g id="pads"><rect x="52" y="300" width="34" height="34" rx="6" fill="#14a3a0"/><rect x="92" y="300" width="34" height="34" rx="6" fill="#d8b24c"/><rect x="132" y="300" width="34" height="34" rx="6" fill="#e0587a"/><rect x="172" y="300" width="34" height="34" rx="6" fill="#7c6cf0"/></g>
-<use href="#pads" x="300"/>
-<path d="M30 40 q14-22 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0" fill="none" stroke="#d8b24c" stroke-width="3" opacity=".8"/>
-<g fill="#14a3a0"><rect x="268" y="384" width="6" height="22" rx="3"/><rect x="280" y="378" width="6" height="34" rx="3"/><rect x="292" y="388" width="6" height="16" rx="3"/></g>
-</svg>
+<img class="hp" src="assets/img/dj-studio.jpg" width="1800" height="1200" alt="David at a DJ controller in his studio, smiling, with guitars on a brick wall behind him" fetchpriority="high">
 </div>
 <div class="logos"><div class="w"><small>Appointments, partners and publishers</small><b>Florida State University</b><b>Syracuse University</b><b>Music Will</b><b>CMA Foundation</b><b>Oxford University Press</b><b>Intellect</b><b>NAfME</b><b>ISME</b></div></div>
 </div>
 
 <style>
 .about .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
-.photo{aspect-ratio:4/5;border-radius:20px;background:repeating-linear-gradient(135deg,var(--card) 0 14px,transparent 14px 28px),var(--card);border:2px dashed var(--line);display:grid;place-items:center;text-align:center;color:var(--soft);padding:20px}
+.photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:55% 30%;border-radius:20px;display:block}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0}
 .stats div{border-top:4px solid var(--g);padding-top:10px}.stats b{display:block;font-size:clamp(28px,3.5vw,40px);line-height:1;color:var(--g)}
 :root[data-theme=dark] .stats b{color:var(--gold)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stats b{color:var(--gold)}}
 .stats span{font-size:14px;color:var(--soft)}
-@media(max-width:760px){.about .w{grid-template-columns:minmax(0,1fr)}.photo{max-width:340px;aspect-ratio:1}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.about .w{grid-template-columns:minmax(0,1fr)}.photo{max-width:380px;aspect-ratio:1}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="about" id="about"><div class="w">
-<div class="photo"><div><b>Headshot</b><br><span class="note">Placeholder: drop in a teaching or studio photo</span></div></div>
+<img class="photo" src="assets/img/headshot.jpg" width="1400" height="933" alt="Portrait of David H. Knapp" loading="lazy">
 <div>
 <h2>Taking popular music seriously in schools</h2>
 <p>David H. Knapp, PhD, is Assistant Professor of Music Education at Florida State University and Editor of the <i>Journal of Popular Music Education</i>. Before FSU he taught at Syracuse University and the Emirates College for Advanced Education in Abu Dhabi.</p>
@@ -108,8 +94,10 @@ nav a:hover{background:#ffffff1f}nav a.cta{background:var(--gold);color:#2a0d16;
 <style>
 .research{background:var(--card)}
 .areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
-.areas article{background:var(--bg);border-radius:18px;padding:24px;display:flex;flex-direction:column}
-.areas svg{width:52px;height:52px;margin-bottom:14px}
+.areas article{background:var(--bg);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.areas .pic{width:100%;height:170px;object-fit:cover;display:block}
+.areas .art{height:170px;background:var(--g);display:grid;place-items:center}.areas .art svg{width:96px;height:96px}
+.areas .b{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}.areas figcaption{font-size:13px;color:var(--soft);margin:-8px 0 14px}
 .areas p{font-size:16px;color:var(--soft)}.areas a{margin-top:auto;font-weight:700;color:var(--g)}
 @media(max-width:1000px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.areas{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -117,14 +105,15 @@ nav a:hover{background:#ffffff1f}nav a.cta{background:var(--gold);color:#2a0d16;
 <h2>Four strands of research</h2>
 <p>Each strand pairs a published research base with resources that teachers, programs and students can use.</p>
 <div class="areas">
-<article><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#6b1d31"/><circle cx="26" cy="26" r="9" fill="#d8b24c"/><circle cx="26" cy="26" r="16" fill="none" stroke="#fff" stroke-opacity=".3"/></svg>
-<h3>Classroom DJing and modern band</h3><p>DJ controllers and the National Core Arts Standards, national profiles of modern band programs, and Music Will partnerships.</p><a href="#publications" data-f="dj">Related work →</a></article>
-<article><svg viewBox="0 0 52 52"><rect x="2" y="2" width="48" height="48" rx="12" fill="#14a3a0"/><path d="M10 30 l6-10 6 14 6-20 6 18 6-8 4 6" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
-<h3>Music technology and AI</h3><p>Machine-learning studies of Soundtrap use worldwide during COVID-19, AI in musical creativity, and agentic media workflows for musicians.</p><a href="#publications" data-f="tech">Related work →</a></article>
-<article><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#d8b24c"/><g fill="#6b1d31"><circle cx="17" cy="22" r="5"/><circle cx="35" cy="22" r="5"/><circle cx="26" cy="18" r="5"/><path d="M8 40c2-8 16-10 18-2 2-8 16-6 18 2z"/></g></svg>
-<h3>Community music</h3><p>The New American All-Stars with refugee youth, the Shelter Band, the SENSES Lab, and the Digital Music Lab at Mercy Works.</p><a href="#publications" data-f="community">Related work →</a></article>
-<article><svg viewBox="0 0 52 52"><ellipse cx="26" cy="26" rx="24" ry="22" fill="#e0587a"/><g fill="#fff" fill-opacity=".85"><ellipse cx="26" cy="16" rx="6" ry="4"/><ellipse cx="16" cy="28" rx="5" ry="4"/><ellipse cx="36" cy="28" rx="5" ry="4"/><ellipse cx="26" cy="36" rx="5" ry="3"/></g></svg>
-<h3>Steel band and world music</h3><p>Curricular steel bands, the Trinidad Masterworks and Monarchs of Calypso series, and multicultural music pedagogy.</p><a href="#publications" data-f="world">Related work →</a></article>
+<article><img class="pic" src="assets/img/bass-live.jpg" width="1400" height="933" alt="David playing electric bass on stage under colored lights" loading="lazy" style="object-position:60% 35%"><div class="b">
+<h3>Classroom DJing and modern band</h3><p>DJ controllers and the National Core Arts Standards, national profiles of modern band programs, and Music Will partnerships.</p><a href="#publications" data-f="dj">Related work →</a></div></article>
+<article><img class="pic" src="assets/img/teaching-keyboard.jpg" width="768" height="576" alt="David pointing at a laptop screen while a student works at a MIDI keyboard" loading="lazy" style="object-position:55% 40%"><div class="b">
+<h3>Music technology and AI</h3><p>Machine-learning studies of Soundtrap use worldwide during COVID-19, AI in musical creativity, and agentic media workflows for musicians.</p><a href="#publications" data-f="tech">Related work →</a></div></article>
+<article><img class="pic" src="assets/img/digital-lab-mercy-works.jpg" width="1024" height="683" alt="David talking with a group of university students in a lab" loading="lazy" style="object-position:50% 30%"><div class="b">
+<h3>Community music</h3><p>The New American All-Stars with refugee youth, the Shelter Band, the SENSES Lab, and the Digital Music Lab at Mercy Works.</p>
+<figcaption>Digital Music Lab at Mercy Works. Photo: Syracuse University</figcaption><a href="#publications" data-f="community">Related work →</a></div></article>
+<article><div class="art" aria-hidden="true"><svg viewBox="0 0 96 96"><ellipse cx="48" cy="50" rx="42" ry="38" fill="#d8b24c"/><ellipse cx="48" cy="50" rx="34" ry="30" fill="#e8c96a"/><g fill="#6b1d31" fill-opacity=".75"><ellipse cx="48" cy="32" rx="9" ry="6"/><ellipse cx="30" cy="50" rx="8" ry="6"/><ellipse cx="66" cy="50" rx="8" ry="6"/><ellipse cx="48" cy="66" rx="8" ry="5"/><ellipse cx="48" cy="49" rx="6" ry="5"/></g></svg></div><div class="b">
+<h3>Steel band and world music</h3><p>Curricular steel bands, the Trinidad Masterworks and Monarchs of Calypso series, and multicultural music pedagogy.</p><a href="#publications" data-f="world">Related work →</a></div></article>
 </div>
 </div></section>
 
@@ -173,6 +162,7 @@ nav a:hover{background:#ffffff1f}nav a.cta{background:var(--gold);color:#2a0d16;
 .media .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
 .media .v{aspect-ratio:16/9;border-radius:16px;background:#1a0f13;display:grid;place-items:center;color:#e9d6db;text-align:center;padding:16px;position:relative}
 .media .v::after{content:"";position:absolute;width:56px;height:56px;border-radius:50%;background:var(--gold);clip-path:polygon(38% 28%,38% 72%,74% 50%);}
+.media .v.ph::after{display:none}.media .v.ph span{background:#000a;padding:4px 8px;border-radius:6px;right:auto}
 .media .v span{position:absolute;bottom:12px;left:14px;right:14px;font-size:14px;text-align:left}
 .news{margin-top:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 32px}
 .news a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700}.news small{display:block;font-weight:400;color:var(--soft)}
@@ -183,7 +173,7 @@ nav a:hover{background:#ffffff1f}nav a.cta{background:var(--gold);color:#2a0d16;
 <p>Episodes, explainers and performances. On the live site these tiles become embedded videos.</p>
 <div class="grid">
 <div class="v"><span>Spin Cycle: latest episode</span></div>
-<div class="v"><span>Explainer series</span></div>
+<figure class="v ph" style="margin:0;background:url(assets/img/stage-interview.jpg) 40% 30%/cover"><span>Onstage conversation at Club Downunder, FSU</span></figure>
 <a class="v" href="https://youtu.be/8_XvArbsh1c" style="text-decoration:none"><span>New American All-Stars: “I’ll Come Back for You” (2021)</span></a>
 </div>
 <p class="note" style="margin-top:10px">Placeholder tiles: swap in your own episode and Reel links.</p>
@@ -220,6 +210,7 @@ nav a:hover{background:#ffffff1f}nav a.cta{background:var(--gold);color:#2a0d16;
 </ul>
 </div>
 <div>
+<img src="assets/img/panel-talk.jpg" width="1400" height="933" alt="David speaking into a microphone on a conference panel" loading="lazy" style="width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:52% 40%;border-radius:18px;display:block;margin-bottom:28px">
 <h3>Popular talks and workshops</h3>
 <ul class="topics">
 <li><b>Scratching the Surface</b><span>Innovative curricula with DJ controllers, built on the National Core Arts Standards.</span></li>
