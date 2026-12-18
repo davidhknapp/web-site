@@ -1,0 +1,25 @@
+name: Deploy to Total Choice Hosting
+# Pushes to main go live. Pushes to staging go to the staging folder.
+on:
+  push:
+    branches: [main, staging]
+  workflow_dispatch:
+concurrency: deploy-${{ github.ref_name }}
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload changed files over FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          server-dir: ${{ github.ref_name == 'main' && './' || './staging/' }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            README.md
