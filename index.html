@@ -93,16 +93,15 @@ nav a:hover{background:#ffffff1f}nav a.cta{background:var(--gold);color:#2a0d16;
 
 <style>
 .research{background:var(--card)}
-.areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
 .areas article{background:var(--bg);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .areas .pic{width:100%;height:170px;object-fit:cover;display:block}
-.areas .art{height:170px;background:var(--g);display:grid;place-items:center}.areas .art svg{width:96px;height:96px}
 .areas .b{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}.areas figcaption{font-size:13px;color:var(--soft);margin:-8px 0 14px}
 .areas p{font-size:16px;color:var(--soft)}.areas a{margin-top:auto;font-weight:700;color:var(--g)}
-@media(max-width:1000px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.areas{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.areas{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="research" id="research"><div class="w">
-<h2>Four strands of research</h2>
+<h2>Three strands of research</h2>
 <p>Each strand pairs a published research base with resources that teachers, programs and students can use.</p>
 <div class="areas">
 <article><img class="pic" src="assets/img/bass-live.jpg" width="1400" height="933" alt="David playing electric bass on stage under colored lights" loading="lazy" style="object-position:60% 35%"><div class="b">
@@ -112,8 +111,6 @@ nav a:hover{background:#ffffff1f}nav a.cta{background:var(--gold);color:#2a0d16;
 <article><img class="pic" src="assets/img/digital-lab-mercy-works.jpg" width="1024" height="683" alt="David talking with a group of university students in a lab" loading="lazy" style="object-position:50% 30%"><div class="b">
 <h3>Community music</h3><p>The New American All-Stars with refugee youth, the Shelter Band, the SENSES Lab, and the Digital Music Lab at Mercy Works.</p>
 <figcaption>Digital Music Lab at Mercy Works. Photo: Syracuse University</figcaption><a href="#publications" data-f="community">Related work →</a></div></article>
-<article><div class="art" aria-hidden="true"><svg viewBox="0 0 96 96"><ellipse cx="48" cy="50" rx="42" ry="38" fill="#d8b24c"/><ellipse cx="48" cy="50" rx="34" ry="30" fill="#e8c96a"/><g fill="#6b1d31" fill-opacity=".75"><ellipse cx="48" cy="32" rx="9" ry="6"/><ellipse cx="30" cy="50" rx="8" ry="6"/><ellipse cx="66" cy="50" rx="8" ry="6"/><ellipse cx="48" cy="66" rx="8" ry="5"/><ellipse cx="48" cy="49" rx="6" ry="5"/></g></svg></div><div class="b">
-<h3>Steel band and world music</h3><p>Curricular steel bands, the Trinidad Masterworks and Monarchs of Calypso series, and multicultural music pedagogy.</p><a href="#publications" data-f="world">Related work →</a></div></article>
 </div>
 </div></section>
 
@@ -153,8 +150,7 @@ nav a:hover{background:#ffffff1f}nav a.cta{background:var(--gold);color:#2a0d16;
 <h2>Publications</h2>
 <p>Refereed articles and chapters, newest first. Filter by strand.</p>
 <div class="chips" role="group" aria-label="Filter publications">
-<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="dj">DJing and modern band</button><button aria-pressed="false" data-f="tech">Technology and AI</button><button aria-pressed="false" data-f="community">Community music</button><button aria-pressed="false" data-f="access">Access and enrollment</button><button aria-pressed="false" data-f="world">Steel band and world music</button>
-</div>
+<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="dj">DJing and modern band</button><button aria-pressed="false" data-f="tech">Technology and AI</button><button aria-pressed="false" data-f="community">Community music</button><button aria-pressed="false" data-f="access">Access and enrollment</button></div>
 <ul id="plist"></ul>
 </div></section>
 
@@ -320,18 +316,18 @@ const P=[
 ["2024","Soundtrap and the Standards","Knapp & Carlson. School Music News","https://www.nyssma.org/wp-content/uploads/2024/06/8.-Research-Article-Soundtrap-and-The-Standards.pdf","tech"],
 ["2023","An exploratory study on the impact of the COVID-19 pandemic on music teacher engagement with Soundtrap","Dockan, Knapp, Clauhs & Powell. Journal of Music, Technology and Education, 16(1)","https://doi.org/10.1386/jmte_00058_1","tech"],
 ["2023","The effects of the COVID-19 pandemic in Canada on the use of Soundtrap","Knapp. Canadian Music Educator","","tech"],
-["2023","Making music on the borders of world and popular musics: Curricular steel bands in the United States","Knapp. In Powell, Pellegrino & Hilliard (Eds.), Teaching Instrumental Music, Oxford","","world"],
+["2023","Making music on the borders of world and popular musics: Curricular steel bands in the United States","Knapp. In Powell, Pellegrino & Hilliard (Eds.), Teaching Instrumental Music, Oxford","",""],
 ["2023","Music teacher perceptions of modern band and Little Kids Rock: A qualitative study of program outcomes","Knapp, Powell & Smith. Music Education Research","https://doi.org/10.1080/14613808.2023.2167967","dj"],
 ["2023","Soundtrap during COVID-19: A machine-learning approach to assess the effects of the pandemic on music education","Knapp, Powell, Smith, Coggiola & Kelsey. Research Studies in Music Education, 45(3)","https://doi.org/10.1177/1321103X221149374","tech"],
 ["2022","National profile of teacher perceptions of teaching and learning in modern band programs in the United States","Knapp, Powell & Smith. Bulletin of the Council for Research in Music Education, 231","https://doi.org/10.5406/21627223.231.05","dj"],
 ["2022","Little Kids Rock and Modern Band in American schools: A punk problematic","Smith, Powell & Knapp. Research in Education","","dj"],
-["2021","Transgressing the borders of music education","Knapp. In Powell & Smith (Eds.), Places and Purposes of Popular Music Education, Intellect","","world community"],
+["2021","Transgressing the borders of music education","Knapp. In Powell & Smith (Eds.), Places and Purposes of Popular Music Education, Intellect","","community"],
 ["2020","The New American All-Stars: Informal learning and community music with refugee youth","Knapp & Abelgore. School Music News","","community"],
 ["2020","Modern band and special learners","Knapp. General Music Today, 34(1)","https://doi.org/10.1177/1048371320942279","dj access"],
 ["2019","The Shelter Band: Homelessness, social support and self-efficacy in a community music partnership","Knapp & Silva. International Journal of Community Music, 12(3)","","community"],
 ["2013","The Shelter Concert Series: Reflections on homelessness and service-learning","Knapp. International Journal of Community Music, 6(3)","","community"],
 ["2013","Share the music: Music majors’ experiences at a community homeless shelter","Knapp & Darrow. Oregon Music Educators Journal, 65(4)","","community"],
-["2011","The inclusive world of music","Knapp. General Music Today, 25(1)","https://doi.org/10.1177/1048371311414183","world access"]];
+["2011","The inclusive world of music","Knapp. General Music Today, 25(1)","https://doi.org/10.1177/1048371311414183","access"]];
 const L=document.getElementById('plist'),B=[...document.querySelectorAll('.chips button')];
 const draw=f=>{L.innerHTML=P.filter(p=>f=='all'||p[4].split(' ').includes(f)).map(p=>`<li><span class="y">${p[0]}</span><div><span class="ti">${p[1]}</span><span class="v">${p[2]}</span>${p[3]?` <a href="${p[3]}">Read →</a>`:''}</div></li>`).join('');B.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f==f))};
 B.forEach(b=>b.addEventListener('click',()=>draw(b.dataset.f)));
